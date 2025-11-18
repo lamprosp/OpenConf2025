@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcade Games Collection - OpenConf2025</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .subtitle {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .game-card {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            text-decoration: none;
+            color: white;
+            display: block;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .game-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .game-icon {
+            font-size: 4em;
+            margin-bottom: 15px;
+        }
+
+        .game-title {
+            font-size: 1.8em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .game-description {
+            font-size: 0.9em;
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+
+        .info-section {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 25px;
+            color: white;
+        }
+
+        .info-section h2 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .info-section p {
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+
+        .info-section ul {
+            margin-top: 10px;
+            margin-left: 20px;
+        }
+
+        .info-section li {
+            margin: 8px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .game-card {
+                padding: 20px;
+            }
+
+            .game-icon {
+                font-size: 3em;
+            }
+
+            .game-title {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Arcade Games Collection</h1>
+        <p class="subtitle">Classic arcade games built with HTML5 and JavaScript</p>
+
+        <div class="games-grid">
+            <a href="games/snake.html" class="game-card">
+                <div class="game-icon">🐍</div>
+                <div class="game-title">Snake</div>
+                <div class="game-description">
+                    Control the snake, eat food, and grow longer without hitting the walls or yourself!
+                </div>
+            </a>
+
+            <a href="games/pong.html" class="game-card">
+                <div class="game-icon">🏓</div>
+                <div class="game-title">Pong</div>
+                <div class="game-description">
+                    The classic paddle game. Compete against the computer and try to win!
+                </div>
+            </a>
+
+            <a href="games/breakout.html" class="game-card">
+                <div class="game-icon">🧱</div>
+                <div class="game-title">Breakout</div>
+                <div class="game-description">
+                    Break all the bricks with the ball. Don't let it fall!
+                </div>
+            </a>
+        </div>
+
+        <div class="info-section">
+            <h2>📖 How to Play</h2>
+            <p>
+                Welcome to the Arcade Games Collection! These games are built with pure HTML5, CSS, and JavaScript,
+                making them easy to run locally without any installation or server setup.
+            </p>
+            <ul>
+                <li><strong>Snake:</strong> Use arrow keys to control the snake's direction</li>
+                <li><strong>Pong:</strong> Move your mouse up and down to control the paddle</li>
+                <li><strong>Breakout:</strong> Move your mouse left and right to control the paddle</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>Made for OpenConf2025 | Just open any HTML file in your browser to play! 🎉</p>
+        </div>
+    </div>
+</body>
+</html>
